@@ -3,9 +3,9 @@ Computer Engineering Student | Aspiring SOC Analyst
 
 # 👋 Hi, I'm Kerollos Wael
 
-## 🛡️ SOC Analyst in Training | 2nd Year Computer Systems Engineering Student
+## 🛡️ Cybersecurity Analyst | Computer Systems Engineering Student
 
-*Turning 20 soon • Computer Systems Engineering Student | Network+ | CCNA | OSCP (Content)
+* Computer Systems Engineering Student | Network+ | OSCP (Content)
 • Defensive security enthusiast who thinks like an attacker*
 
 ---
